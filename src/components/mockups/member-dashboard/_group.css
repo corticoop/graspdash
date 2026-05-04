@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+/* Apply Montserrat as the default font for this dashboard */
+.dashboard-root {
+  font-family: 'Montserrat', sans-serif;
+  color: #2E3D45;
+}
+
+.dashboard-root h1,
+.dashboard-root h2,
+.dashboard-root h3,
+.dashboard-root h4,
+.dashboard-root h5,
+.dashboard-root h6 {
+  color: #2E3D45;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.dashboard-root a {
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.dashboard-root button {
+  font-family: 'Montserrat', sans-serif;
+}
